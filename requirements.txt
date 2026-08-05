@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-groq
+python-dotenv
+duckduckgo-search
+streamlit
+groq
+duckduckgo-search
+python-dotenv
