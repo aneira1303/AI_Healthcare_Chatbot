@@ -1,13 +1,8 @@
-print("Loading internet_search.py...")
-
-try:
-    from langchain_community.tools import DuckDuckGoSearchResults
-    print("DuckDuckGoSearchResults imported successfully.")
-except Exception as e:
-    print("IMPORT ERROR:", e)
-    raise
-
-search = DuckDuckGoSearchResults()
+from langchain_community.tools import DuckDuckGoSearchResults
 
 def search_web(query):
-    return search.run(query)
+    try:
+        search = DuckDuckGoSearchResults()
+        return search.invoke(query)
+    except Exception as e:
+        return f"Internet search unavailable: {e}"
